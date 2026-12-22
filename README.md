@@ -74,7 +74,7 @@ The forwarder needs no public networking and no volume, and runs as a single rep
 
 ## Development
 
-See [CLAUDE.md](CLAUDE.md). This repository is a release mirror of `packages/railway-forwarder` in the Sazabi monorepo; a maintainer-dispatched release pushes a `vX.Y.Z` tag here, which publishes `ghcr.io/sazabi/railway-forwarder:vX.Y.Z`.
+This repository is a release mirror of `packages/railway-forwarder` in the Sazabi monorepo; a maintainer-dispatched release pushes a `vX.Y.Z` tag here, which publishes `ghcr.io/sazabi/railway-forwarder:vX.Y.Z`.
 
 ## Credits
 
